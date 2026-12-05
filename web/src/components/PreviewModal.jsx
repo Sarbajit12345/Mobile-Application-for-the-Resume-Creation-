@@ -81,6 +81,8 @@ export default function PreviewModal({ isOpen, onClose, resumeData, templateId, 
             }}>
             <option value="executive-split">Executive Split Layout (Sarbajit Target)</option>
             <option value="modern-minimal">Modern Minimalist Layout</option>
+            <option value="tech-bold">Tech Innovator & Architect</option>
+            <option value="ats-classic">ATS High-Score Classic</option>
           </select>
 
           {/* Print Button */}
@@ -116,7 +118,7 @@ export default function PreviewModal({ isOpen, onClose, resumeData, templateId, 
       {/* Main Document View Canvas */}
       <main style={{
         flex: 1, overflowY: 'auto', padding: '2.5rem 1.5rem', display: 'flex',
-        justify: 'center', background: '#0f172a'
+        justifyContent: 'center', background: '#0f172a'
       }}>
         <div style={{
           transform: `scale(${zoomLevel / 100})`, transformOrigin: 'top center',
